@@ -1,0 +1,11 @@
+services:
+  vue:
+    build:
+      context: .
+    container_name: vue_client
+    ports:
+      - "8080:5173"
+    volumes:
+      - ./frontend/quiz-app:/app
+      - /app/node_modules
+    command:  npm run dev -- --host
